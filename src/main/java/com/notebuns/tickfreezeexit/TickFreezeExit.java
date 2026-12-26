@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.tickfreezeexit;
 
 import net.minecraft.server.MinecraftServer;
@@ -11,7 +17,10 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 @Mod(value = TickFreezeExit.MOD_ID, dist = Dist.DEDICATED_SERVER)
+@InflexusProprietary
 public final class TickFreezeExit {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_5227ace61399bc97a2fe2c27";
     public static final String MOD_ID = "tickfreezeexit";
     private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
     private static final long FREEZE_MS = Long.getLong("tickfreezeexit.freezeSeconds", 300L) * 1000L;
